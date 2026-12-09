@@ -1,16 +1,14 @@
-# Random Password Generator (Python)
+## Advanced tier (GUI)
+Run: python password_generator_gui.py
 
-A command-line tool that generates random passwords from user-chosen criteria.
+- Length spinbox and character-type checkboxes
+- Uses the secrets module (cryptographically secure)
+- Strength indicator (Weak / Medium / Strong)
+- Password copied to the clipboard automatically
+- Option to exclude ambiguous characters (0 O 1 l I)
+- Shows the last 5 passwords of the current session
 
-## Features
-- Length of at least 8 characters
-- Choose uppercase, lowercase, numbers, and symbols (at least 2 types)
-- Every selected type is guaranteed to appear in the password
-- Input validation with a maximum of 5 attempts
-- Option to generate another password without restarting
-
-## How to run
-python password_generator.py
-
-## Concepts practiced
-Functions, loops, input validation, dictionaries, the string and random modules.
+## Privacy and security
+Passwords are generated locally and shown only in the window. They are
+copied to the clipboard but never saved to a file or sent anywhere.
+History exists in memory only and disappears when the app closes.
